@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/FandeadAlter/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab-entry/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/FandeadAlter/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab-entry/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 
-> Rain left my ojek driver and me one helmet between us, so we swapped it at six red lights and arrived half-dry, fully bonded.
+> My ojek driver brought one helmet for two heads in the rain, so we swapped it at six red lights, kept score of whose head was drier, and missed two greens.
 
-One line, 125 characters: a late excuse built on a shared helmet, six red lights, and an unexpected friendship.
+One line, 155 characters: a late excuse built on a shared helmet, a dryness score, and two missed greens.
 
 ## Run it
 
